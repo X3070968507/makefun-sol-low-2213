@@ -7,9 +7,14 @@ predicted lowest SOL price in USD, plus the reason for the call.
 
 import os
 
+# Revised call: the first draft stopped at Dec 6 support, but a slide
+# already down about 17% in a week usually undercuts the obvious prior
+# low to trigger stops before buyers step in, so the predicted low now
+# sits just under that Dec 6 print instead of above it.
 ENTRY = (
-    "$57.10 \u2014 SOL loses today's $58.68 low and slides toward "
-    "Dec 6 support as the weekly downtrend continues."
+    "$56.38 \u2014 SOL breaks today's $58.68 low, stop-hunts under "
+    "Dec 6's $56.49 low, then bids return; a 17% weekly slide rarely "
+    "ends on a higher low."
 )
 
 
